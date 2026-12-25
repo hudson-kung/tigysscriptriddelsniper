@@ -13,9 +13,9 @@ end
 local function round(o, n) make("UICorner",o,{CornerRadius=UDim.new(0,n)}) end
 local function border(o) make("UIStroke",o,{Color=Color3.fromRGB(36,36,51),Thickness=1.5}) end
 local white, muted = Color3.fromRGB(239,240,255), Color3.fromRGB(137,146,176)
-local purple, dark = Color3.fromRGB(113,123,255), Color3.fromRGB(21,21,32)
+local purple, dark = Color3.fromRGB(255,145,57), Color3.fromRGB(32,22,18)
 local gui=make("ScreenGui",pg,{Name="TigyRiddleUI",ResetOnSpawn=false})
-local panel=make("Frame",gui,{Position=UDim2.new(.5,-255,.5,-222),Size=UDim2.fromOffset(510,444),BackgroundColor3=Color3.fromRGB(10,10,17),BorderSizePixel=0})
+local panel=make("Frame",gui,{Position=UDim2.new(.5,-255,.5,-222),Size=UDim2.fromOffset(510,444),BackgroundColor3=Color3.fromRGB(18,11,8),BorderSizePixel=0})
 round(panel,27); border(panel)
 local scale=make("UIScale",panel,{Scale=1})
 local function resize()
@@ -32,9 +32,9 @@ local function card(parent,x,y,w,h)
 	round(o,18); border(o); return o
 end
 local header=make("Frame",panel,{Size=UDim2.fromOffset(355,77),BackgroundTransparency=1})
-local icon=make("Frame",header,{Position=UDim2.fromOffset(20,17),Size=UDim2.fromOffset(45,45),BackgroundColor3=Color3.fromRGB(62,52,255),BorderSizePixel=0}); round(icon,15)
-local t=label(icon,"T",0,0,45,45,22,white,Enum.Font.GothamBold); t.TextXAlignment=Enum.TextXAlignment.Center
-label(header,"Tigy AI Riddle Solver",80,17,280,25,18,white,Enum.Font.GothamBold)
+local icon=make("Frame",header,{Position=UDim2.fromOffset(20,17),Size=UDim2.fromOffset(45,45),BackgroundColor3=Color3.fromRGB(242,107,24),BorderSizePixel=0}); round(icon,15)
+local t=label(icon,"R",0,0,45,45,22,white,Enum.Font.GothamBold); t.TextXAlignment=Enum.TextXAlignment.Center
+label(header,"Riddler Sniper",80,17,280,25,18,white,Enum.Font.GothamBold)
 label(header,"Listening for riddles",80,45,270,20,14,muted)
 local drag=make("UIDragDetector",header,{ResponseStyle=Enum.UIDragDetectorResponseStyle.CustomOffset})
 local start
